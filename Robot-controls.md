@@ -7,14 +7,14 @@ RJ(Right joystick): robot rotation, shooting angle.
 RB(Right bumper): max arm rotate speed.
 LT(Left trigger): pick up notes.
 RT(Right trigger): shoot.
--------------------------------------------------------
+
 A: Auto-shoot AMP.
 B: Auto shoot speaker.
 Y: Climb.
--------------------------------------------------------
+
 START: Reset gyro for field relative orientation.
--------------------------------------------------------
-TO BE ASSIGNEDl:
+
+TO BE ASSIGNED:
 X
 LB(Left bumper)
 
